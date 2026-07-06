@@ -1,0 +1,20 @@
+{% extends 'basetemplate.html' %}
+{% load static %}
+
+{% block title %}หน้าหลัก - ร้านความรู้ที่หาไม่ได้จากที่อื่น{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm text-center">
+
+    <div class="mb-5">
+       <img src="{% static 'images/0000.jpg' %}" class="card-img-top img-fluid"  style="height: 250px; object-fit: contain; background-color: #f8f9fa;">
+
+    </div>
+    <h1 class="display-5 fw-bold text-primary">ยินดีต้อนรับสู่  ร้านความรู้ที่หาไม่ได้จากที่อื่น</h1>
+    <p class="lead mt-3">ยินดีต้อนรับสู่ ร้านความรู้ที่หาไม่ได้จากที่อื่น รวมหนังสือจากทั่วโลกไว้แล้วที่นี่</p>
+
+    <hr class="my-4">
+
+<a class="btn btn-primary btn-lg px-4" href="/product/" role="button">ดูเมนูสินค้าเลย📚</a>
+</div>
+{% endblock %}

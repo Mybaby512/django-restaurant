@@ -1,0 +1,42 @@
+{% extends 'basetemplate.html' %}
+{% load static %}
+{% block title %}เมนูสินค้า - ร้านความรู้ที่หาไม่ได้จากที่อื่น{% endblock %}
+
+{% block content %}
+<h2 class="text-center fw-bold mb-5 text-dark">หนังสือของทางร้าน</h2>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    <!-- รายการที่ 1 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/0001.jpg' %}" class="card-img-top" alt="หนังสือ" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">ฝันดีนะปุนปุน</h5>
+                <p class="card-text text-muted">เรื่องราวที่ อาซาโอะ อินิโอะ นักเขียนการ์ตูนวัยรุ่นชั้นแนวหน้าและเป็นตัวแทนนักเขียนการ์ตูนในยุคศตวรรษที่ 20 ใช้เวลาสร้างสรรค์อย่างต่อเนื่องมาเป็นเวลา 6 ปีครึ่ง——ในที่สุดก็ดำเนินมาถึงตอนจบ!</p>
+                <span class="badge bg-success fs-6">ราคา 299 บาท</span>
+            </div>
+        </div>
+    </div>
+    <!-- รายการที่ 2 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/0002.jpg' %}" class="card-img-top" alt="หนังสือ" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">คดีฆาตกรรมนกกระเรียนพันตัว</h5>
+                <p class="card-text text-muted">เหตุการณ์ที่พัวพันกันสองเหตุการณ์จะเกี่ยวข้องกันอย่างไร สองแพทย์สาวจะช่วยกันไขคดีสำเร็จหรือไม่ มาร่วมลุ้นไปกับ พวกเธอใน คดีฆาตกรรมนกกระเรียนพันตัว</p>
+                <span class="badge bg-success fs-6">ราคา 289 บาท</span>
+            </div>
+        </div>
+    </div>
+    <!-- รายการที่ 3 -->
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="{% static 'images/0003.jpg' %}" class="card-img-top" alt="หนังสือ" style="height: 200px; object-fit: cover;">
+            <div class="card-body text-center">
+                <h5 class="card-title fw-bold text-danger">คดีฆาตกรรมในบ้านสิบเหลี่ยม</h5>
+                <p class="card-text text-muted">นิยายลึกลับสืบสวนคดีฆาตกรรมแปลญี่ปุ่น ที่ยอดเยี่ยมติดอันดับยอดนิยมตลอดกาล</p>
+                <span class="badge bg-success fs-6">ราคา 259 บาท</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
